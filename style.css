@@ -1,0 +1,10 @@
+:root{--bg:#fff8e8;--fg:#3b2a1f;--karte:#fff;--rand:#e6d3ac;--link:#8a3b1f;--kopf:#1d2b3a}
+@media (prefers-color-scheme:dark){:root{--bg:#16212c;--fg:#f3e9d6;--karte:#1d2b3a;--rand:#3a4b5c;--link:#ffc36b;--kopf:#0f1821}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 -apple-system,"Segoe UI",Roboto,"Noto Sans Thai",sans-serif}
+header{background:var(--kopf);color:#fff6dc;text-align:center;padding:36px 16px 28px}header img{width:112px;height:112px;border-radius:25px}
+h1{margin:12px 0 4px;font-size:34px;line-height:1.2}header p{margin:0;font-size:19px}
+main{max-width:860px;margin:0 auto;padding:24px 16px 48px}h2{font-size:23px;margin:32px 0 8px}h3{font-size:18px;margin:20px 0 4px}a{color:var(--link)}
+nav{text-align:center;padding:12px 16px}nav a{display:inline-block;margin:4px 10px}
+.bilder{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}.bilder img{width:100%;height:auto;border-radius:12px;display:block}
+.karte{background:var(--karte);border:1px solid var(--rand);border-radius:14px;padding:6px 18px 14px;margin:14px 0}
+footer{border-top:1px solid var(--rand);text-align:center;padding:18px 16px 32px;font-size:15px}footer a{margin:0 8px}
